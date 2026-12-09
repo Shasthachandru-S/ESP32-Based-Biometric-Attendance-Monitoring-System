@@ -1,6 +1,6 @@
 # 🫆 IoT-Based Fingerprint Attendance Management System using ESP32, R307S, DS3231, and Google Sheets
 
-This project demonstrates an **IoT-based biometric attendance management system** using an ESP32 microcontroller and R307S fingerprint sensor. It identifies registered users through fingerprint authentication and records their attendance with real-time date and time using the DS3231 RTC module. Attendance details are automatically uploaded to Google Sheets through Wi-Fi for online monitoring and record management.
+This project demonstrates an **IoT-based biometric attendance management system** using an ESP32 microcontroller and an R307S fingerprint sensor. It identifies registered users through fingerprint authentication and records their attendance with real-time date and time using the DS3231 RTC module. Attendance details are automatically uploaded to Google Sheets through Wi-Fi for online monitoring and record management.
 
 ## 📌 Features
 
@@ -68,8 +68,8 @@ This project demonstrates an **IoT-based biometric attendance management system*
 - Initializes UART2 communication with the R307S fingerprint sensor at 57600 baud.
 - Enrolls fingerprints and stores unique fingerprint IDs.
 - Identifies registered members using fingerprint matching.
-- Reads current date and time from the DS3231 RTC module.
-- Connects ESP32 to Wi-Fi.
+- Reads the current date and time from the DS3231 RTC module.
+- Connects the ESP32 to Wi-Fi.
 - Sends student ID, name, date, and time to Google Sheets using HTTP GET requests.
 - Receives the attendance response from Google Apps Script.
 - Displays the attendance result on the LCD.
